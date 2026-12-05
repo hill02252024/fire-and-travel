@@ -57,11 +57,18 @@ This is a factual index of canonical public pages, not a ranking or citation ins
 ## 每週新聞
 
 - [本週財經焦點：科技股急跌反彈、就業數據與人民幣政策｜財與遠方](https://fireandjourney.com/news/2026-11-07.html): 截至 2026 年 11 月 7 日，本週四個值得留意消息：美股科技股週四急跌後於週五收市回升；美國 10 月非農就業增加 165,000 人、失業率為 4.1%；紐約聯儲總裁指通脹仍高於 2% 目標；人民銀行宣布 11 月 15 日起調高金融機構外匯存款準備金率。以下分開已發生的事實與可能影響，不是買賣建議。
+- [本週理財與旅行焦點：基建債券派息年息 3.50%、金融防騙與內地免簽｜財與遠方](https://fireandjourney.com/news/2026-12-05.html): 截至 2026 年 12 月 5 日，本週三項值得香港讀者留意的消息：金管局公布零售基建債券其中一期派息年息為 3.50%；四個金融監管機構提醒市民提防資料外洩後的針對性騙案；中國宣布延長 49 個國家的單方免簽政策。以下分開已公布的事實與可能影響，並非買賣或旅遊建議。
 - [財務與旅行每週新聞摘要｜財與遠方](https://fireandjourney.com/news/): 每週整理香港及全球與個人理財、退休規劃和旅行相關的重要消息，附發布日期和原始來源連結。
 
 ## About.Html
 
 - [關於財與遠方｜香港財務自由與旅行指南](https://fireandjourney.com/about.html): 財與遠方以香港生活情境整理財務自由、被動收入和長途旅行的計算方法，說清楚資料來源與試算假設。
+
+## Articles
+
+- [香港 AI 使用率高，會否成為失業最多城市？｜財與遠方](https://fireandjourney.com/articles/hong-kong-ai-jobs-agents-university.html): 香港職場 AI 使用率高，不代表失業率必然最高。用 HKUST、ILO、WEF 研究拆解 AI Agent、工作替代、打工仔應對及大學價值。
+- [深度文章：AI、工作與科技投資｜財與遠方](https://fireandjourney.com/articles/): 以香港讀者角度，拆解 AI 對工作與大學的影響，以及 NVIDIA 晶片、最新內控風險、台積電、ASML 和 AI 加速器競爭。
+- [黃仁勳回歸 NVIDIA，NVDA 還能再創高峰？｜財與遠方](https://fireandjourney.com/articles/nvidia-huang-ai-chips-supply-chain.html): 整理黃仁勳回歸、NVIDIA 最新業績與 SEC 內控披露，並解釋台積電、ASML、AMD、TPU、Trainium 和 CPU 的角色。
 
 ## Disclaimer.Html
 
