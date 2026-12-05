@@ -1,5 +1,20 @@
 {
   "published": "2026-11-01",
+  "featuredArticles": [
+    {
+      "eyebrow": "工作與教育",
+      "title": "香港 AI 使用率高，會否成為失業最多城市？",
+      "description": "以香港職場調查和全球就業研究，拆解 AI Agent、工作轉型、打工仔準備方式，以及大學教育的長遠價值。",
+      "url": "/articles/hong-kong-ai-jobs-agents-university.html"
+    },
+    {
+      "eyebrow": "NVIDIA 與晶片供應鏈",
+      "title": "黃仁勳回歸 NVIDIA，NVDA 還能再創高峰？",
+      "description": "由 NVIDIA 設計、台積電製造、ASML 設備到 AI 晶片競爭，整理供應鏈與投資風險。",
+      "url": "/articles/nvidia-huang-ai-chips-supply-chain.html"
+    }
+  ],
+
   "guides": [
     {
       "slug": "nvidia-hbm-memory-supply-chain",
@@ -310,7 +325,7 @@
           "heading": "每月用十分鐘做一次預算檢查",
           "paragraphs": [
             "月初先定一個可行額度，月底比較預算和實際支出。只要找出一兩項差距最大的類別，下一個月微調即可；不必為了偶爾超支推翻整份計劃。若預算長期入不敷出，先檢查固定合約、債務利息和收入穩定性，再決定是否需要削減支出或增加收入。",
-            "預算也應留有彈性。突發醫療、家人需要或工作變動都會改變現金流；因此應急儲備和日常預算要分開看。可以先閱讀<a href=\"/fire-and-travel/guides/emergency-fund-hk.html\">香港應急儲備指南</a>，再用<a href=\"/fire-and-travel/calculators/travel.html\">旅行現金流試算器</a>估算旅費會否影響日常帳單。"
+            "預算也應留有彈性。突發醫療、家人需要或工作變動都會改變現金流；因此應急儲備和日常預算要分開看。可以先閱讀<a href=\"/guides/emergency-fund-hk.html\">香港應急儲備指南</a>，再用<a href=\"/calculators/travel.html\">旅行現金流試算器</a>估算旅費會否影響日常帳單。"
           ]
         }
       ],
@@ -337,11 +352,11 @@
       "related": [
         {
           "title": "香港應急儲備要多少？",
-          "url": "/fire-and-travel/guides/emergency-fund-hk.html"
+          "url": "/guides/emergency-fund-hk.html"
         },
         {
           "title": "FIRE 目標怎樣估算？",
-          "url": "/fire-and-travel/guides/fire-number.html"
+          "url": "/guides/fire-number.html"
         }
       ]
     },
@@ -370,7 +385,7 @@
           "heading": "使用後要補回，並定期重算",
           "paragraphs": [
             "應急金可以用於真正的突發需要，例如收入突然中斷、必要醫療或重要家居維修；使用後，把補回目標放回預算。若搬屋、生育、失業、轉為自由工作或家庭責任改變，基本月支出和所需緩衝也要重新計算。",
-            "建立安全網後，再把不同目標分開：短期內要用的旅費、長期退休投資和應急金，不應混成一個總額。想進一步整理收支，可先看<a href=\"/fire-and-travel/guides/hk-monthly-budget.html\">香港每月預算指南</a>；想測試退休目標，請看<a href=\"/fire-and-travel/calculators/fire.html\">FIRE 年期試算器</a>。"
+            "建立安全網後，再把不同目標分開：短期內要用的旅費、長期退休投資和應急金，不應混成一個總額。想進一步整理收支，可先看<a href=\"/guides/hk-monthly-budget.html\">香港每月預算指南</a>；想測試退休目標，請看<a href=\"/calculators/fire.html\">FIRE 年期試算器</a>。"
           ]
         }
       ],
@@ -397,11 +412,11 @@
       "related": [
         {
           "title": "香港每月預算怎樣做？",
-          "url": "/fire-and-travel/guides/hk-monthly-budget.html"
+          "url": "/guides/hk-monthly-budget.html"
         },
         {
           "title": "被動收入不是零工作",
-          "url": "/fire-and-travel/guides/passive-income.html"
+          "url": "/guides/passive-income.html"
         }
       ]
     },
@@ -430,7 +445,7 @@
           "heading": "用複利做計劃時要同時看三件事",
           "paragraphs": [
             "第一是時間：較早開始可增加累積期，但不能因此忽略短期現金需要。第二是淨回報：產品費用、交易成本和稅務會減少留在帳戶內繼續增長的金額。第三是風險：較高的預期回報通常伴隨較大波動，不能只把樂觀情境當基準。",
-            "可以用低、中、高三種假設做情境分析，另外加入通脹和收入中斷情境。若目標是財務獨立，可把年度支出、資產和自選提款率帶入<a href=\"/fire-and-travel/calculators/fire.html\">FIRE 年期試算器</a>；該試算器同樣只提供估算。"
+            "可以用低、中、高三種假設做情境分析，另外加入通脹和收入中斷情境。若目標是財務獨立，可把年度支出、資產和自選提款率帶入<a href=\"/calculators/fire.html\">FIRE 年期試算器</a>；該試算器同樣只提供估算。"
           ]
         }
       ],
@@ -457,11 +472,11 @@
       "related": [
         {
           "title": "FIRE 目標怎樣估算？",
-          "url": "/fire-and-travel/guides/fire-number.html"
+          "url": "/guides/fire-number.html"
         },
         {
           "title": "投資費用清單",
-          "url": "/fire-and-travel/guides/investment-fees-hk.html"
+          "url": "/guides/investment-fees-hk.html"
         }
       ]
     },
@@ -496,7 +511,7 @@
           "heading": "開始前先檢查供款和產品成本",
           "paragraphs": [
             "先確認投資期、每月可負擔金額、最低交易單位、交易費用、買賣差價和是否能暫停供款。讀清楚產品文件，了解投資範圍、費用、派息和主要風險。若中途需要用錢，價格下跌時可能要以虧損出售。",
-            "可以閱讀<a href=\"/fire-and-travel/guides/investment-fees-hk.html\">香港投資費用清單</a>和<a href=\"/fire-and-travel/guides/investment-diversification.html\">分散投資指南</a>，再決定定期投入是否符合自己的現金流和目標。"
+            "可以閱讀<a href=\"/guides/investment-fees-hk.html\">香港投資費用清單</a>和<a href=\"/guides/investment-diversification.html\">分散投資指南</a>，再決定定期投入是否符合自己的現金流和目標。"
           ]
         }
       ],
@@ -523,11 +538,11 @@
       "related": [
         {
           "title": "指數基金與 ETF 有甚麼分別？",
-          "url": "/fire-and-travel/guides/index-funds-etfs.html"
+          "url": "/guides/index-funds-etfs.html"
         },
         {
           "title": "投資費用清單",
-          "url": "/fire-and-travel/guides/investment-fees-hk.html"
+          "url": "/guides/investment-fees-hk.html"
         }
       ]
     },
@@ -563,7 +578,7 @@
           "heading": "ETF 方便交易，不代表沒有風險",
           "paragraphs": [
             "ETF 可以像股票般在交易時段買賣，但市價會受供求和市場流動性影響，未必完全等於基金資產淨值。海外資產、不同交易時間、匯率、追蹤偏差和交易成本都可能影響結果。產品獲監管機構認可，也不等於監管機構推介或保證回報。",
-            "如果你重視低成本或分散投資，仍要核對整體持倉和收費。可延伸閱讀<a href=\"/fire-and-travel/guides/investment-fees-hk.html\">投資費用清單</a>、<a href=\"/fire-and-travel/guides/investment-diversification.html\">分散投資指南</a>和<a href=\"/fire-and-travel/guides/dividend-yield-vs-total-return.html\">股息率與總回報</a>。"
+            "如果你重視低成本或分散投資，仍要核對整體持倉和收費。可延伸閱讀<a href=\"/guides/investment-fees-hk.html\">投資費用清單</a>、<a href=\"/guides/investment-diversification.html\">分散投資指南</a>和<a href=\"/guides/dividend-yield-vs-total-return.html\">股息率與總回報</a>。"
           ]
         }
       ],
@@ -590,11 +605,11 @@
       "related": [
         {
           "title": "平均成本法（月供投資）",
-          "url": "/fire-and-travel/guides/dollar-cost-averaging.html"
+          "url": "/guides/dollar-cost-averaging.html"
         },
         {
           "title": "高股息等於高回報嗎？",
-          "url": "/fire-and-travel/guides/dividend-yield-vs-total-return.html"
+          "url": "/guides/dividend-yield-vs-total-return.html"
         }
       ]
     },
@@ -628,7 +643,7 @@
           "heading": "分散投資的限制和檢視方法",
           "paragraphs": [
             "不同資產在壓力市況下可能同時下跌，過去的相關性也不保證未來相同。分散可以降低某些單一持倉或行業事件帶來的影響，但仍有市場、利率、通脹、匯率和流動性風險。",
-            "可以先寫下每項資產的用途、比重和可能損失，再在收入、家庭責任或投資目標有重大變化時檢視。不要為追逐最近表現而頻繁轉換；費用和稅務也會影響淨結果。更多入門內容見<a href=\"/fire-and-travel/guides/index-funds-etfs.html\">指數基金與 ETF 指南</a>及<a href=\"/fire-and-travel/guides/mpf-fund-fees.html\">強積金基金比較指南</a>。"
+            "可以先寫下每項資產的用途、比重和可能損失，再在收入、家庭責任或投資目標有重大變化時檢視。不要為追逐最近表現而頻繁轉換；費用和稅務也會影響淨結果。更多入門內容見<a href=\"/guides/index-funds-etfs.html\">指數基金與 ETF 指南</a>及<a href=\"/guides/mpf-fund-fees.html\">強積金基金比較指南</a>。"
           ]
         }
       ],
@@ -655,11 +670,11 @@
       "related": [
         {
           "title": "指數基金與 ETF 有甚麼分別？",
-          "url": "/fire-and-travel/guides/index-funds-etfs.html"
+          "url": "/guides/index-funds-etfs.html"
         },
         {
           "title": "強積金基金怎樣比較？",
-          "url": "/fire-and-travel/guides/mpf-fund-fees.html"
+          "url": "/guides/mpf-fund-fees.html"
         }
       ]
     },
@@ -693,7 +708,7 @@
           "heading": "用淨回報比較，而不是只追求最低費用",
           "paragraphs": [
             "費用重要，但不是唯一因素。風險、投資範圍、追蹤表現、流動性、服務和產品結構也要一起看。費用低不代表沒有風險或一定較適合；費用高也不代表能帶來較高回報。",
-            "每次作決定前，先確認自己理解費用由誰收取、何時扣除、是否會隨資產或交易額改變，以及退出時還有沒有成本。比較基金可參考<a href=\"/fire-and-travel/guides/index-funds-etfs.html\">指數基金與 ETF 指南</a>；強積金則可看<a href=\"/fire-and-travel/guides/mpf-fund-fees.html\">強積金基金比較指南</a>。"
+            "每次作決定前，先確認自己理解費用由誰收取、何時扣除、是否會隨資產或交易額改變，以及退出時還有沒有成本。比較基金可參考<a href=\"/guides/index-funds-etfs.html\">指數基金與 ETF 指南</a>；強積金則可看<a href=\"/guides/mpf-fund-fees.html\">強積金基金比較指南</a>。"
           ]
         }
       ],
@@ -720,11 +735,11 @@
       "related": [
         {
           "title": "指數基金與 ETF 有甚麼分別？",
-          "url": "/fire-and-travel/guides/index-funds-etfs.html"
+          "url": "/guides/index-funds-etfs.html"
         },
         {
           "title": "平均成本法（月供投資）",
-          "url": "/fire-and-travel/guides/dollar-cost-averaging.html"
+          "url": "/guides/dollar-cost-averaging.html"
         }
       ]
     },
@@ -785,11 +800,11 @@
       "related": [
         {
           "title": "被動收入不是零工作",
-          "url": "/fire-and-travel/guides/passive-income.html"
+          "url": "/guides/passive-income.html"
         },
         {
           "title": "投資費用清單",
-          "url": "/fire-and-travel/guides/investment-fees-hk.html"
+          "url": "/guides/investment-fees-hk.html"
         }
       ]
     },
@@ -824,7 +839,7 @@
           "heading": "每次轉換前先讀計劃文件",
           "paragraphs": [
             "基金資訊和收費可更新，應以受託人、積金局和最新基金便覽為準。過往表現不代表未來結果；頻密追逐短期升幅也可能令組合偏離原本目標，並增加轉換或交易成本。",
-            "可到<a href=\"https://mfp.mpfa.org.hk/eng/\" target=\"_blank\" rel=\"noopener noreferrer\">積金局 MPF Fund Platform</a>查看最新基金資料，並閱讀<a href=\"/fire-and-travel/guides/investment-fees-hk.html\">投資費用指南</a>。如不明白個別計劃條款，應向受託人或合資格專業人士查詢。"
+            "可到<a href=\"https://mfp.mpfa.org.hk/eng/\" target=\"_blank\" rel=\"noopener noreferrer\">積金局 MPF Fund Platform</a>查看最新基金資料，並閱讀<a href=\"/guides/investment-fees-hk.html\">投資費用指南</a>。如不明白個別計劃條款，應向受託人或合資格專業人士查詢。"
           ]
         }
       ],
@@ -855,11 +870,11 @@
       "related": [
         {
           "title": "分散投資怎樣做？",
-          "url": "/fire-and-travel/guides/investment-diversification.html"
+          "url": "/guides/investment-diversification.html"
         },
         {
           "title": "香港投資費用清單",
-          "url": "/fire-and-travel/guides/investment-fees-hk.html"
+          "url": "/guides/investment-fees-hk.html"
         }
       ]
     },
@@ -925,11 +940,11 @@
       "related": [
         {
           "title": "被動收入不是零工作",
-          "url": "/fire-and-travel/guides/passive-income.html"
+          "url": "/guides/passive-income.html"
         },
         {
           "title": "投資費用清單",
-          "url": "/fire-and-travel/guides/investment-fees-hk.html"
+          "url": "/guides/investment-fees-hk.html"
         }
       ]
     },
@@ -1028,11 +1043,11 @@
         },
         {
           "title": "香港每月預算怎樣做？",
-          "url": "/fire-and-travel/guides/hk-monthly-budget.html"
+          "url": "/guides/hk-monthly-budget.html"
         },
         {
           "title": "FIRE 年期試算器",
-          "url": "/fire-and-travel/calculators/fire.html"
+          "url": "/calculators/fire.html"
         }
       ]
     },
@@ -1068,7 +1083,7 @@
         {
           "heading": "亞洲讀者現在可以怎樣使用這個概念？",
           "paragraphs": [
-            "如果想在自己的地區實行，可以用當地貨幣記錄到手收入、下一次發薪日前到期帳單、儲蓄安排和日常支出，再按自己的發薪週期檢查剩餘現金。香港讀者可配合<a href=\"/fire-and-travel/guides/hk-monthly-budget.html\">香港每月預算指南</a>和<a href=\"/fire-and-travel/guides/emergency-fund-hk.html\">香港應急儲備指南</a>；其他地區則應採用符合當地貨幣和銀行格式的工具。",
+            "如果想在自己的地區實行，可以用當地貨幣記錄到手收入、下一次發薪日前到期帳單、儲蓄安排和日常支出，再按自己的發薪週期檢查剩餘現金。香港讀者可配合<a href=\"/guides/hk-monthly-budget.html\">香港每月預算指南</a>和<a href=\"/guides/emergency-fund-hk.html\">香港應急儲備指南</a>；其他地區則應採用符合當地貨幣和銀行格式的工具。",
             "若將來要把 Payday Compass 正式推向亞洲市場，至少需要本地貨幣和語言設定、相應地區的 CSV 格式支援，以及清楚說明當地資料與私隱安排；在這些支援完成前，不應把它宣傳成已適用於亞洲所有用戶。"
           ]
         }
@@ -1100,15 +1115,15 @@
       "related": [
         {
           "title": "香港每月預算怎樣做？",
-          "url": "/fire-and-travel/guides/hk-monthly-budget.html"
+          "url": "/guides/hk-monthly-budget.html"
         },
         {
           "title": "香港應急儲備要多少？",
-          "url": "/fire-and-travel/guides/emergency-fund-hk.html"
+          "url": "/guides/emergency-fund-hk.html"
         },
         {
           "title": "美國打工仔出糧後怎樣預算？",
-          "url": "/fire-and-travel/guides/payday-compass.html"
+          "url": "/guides/payday-compass.html"
         }
       ]
     },
@@ -1174,15 +1189,15 @@
       "related": [
         {
           "title": "香港每月預算怎樣做？",
-          "url": "/fire-and-travel/guides/hk-monthly-budget.html"
+          "url": "/guides/hk-monthly-budget.html"
         },
         {
           "title": "月光族如何建立緊急預備金？",
-          "url": "/fire-and-travel/guides/emergency-fund-paycheck-to-paycheck.html"
+          "url": "/guides/emergency-fund-paycheck-to-paycheck.html"
         },
         {
           "title": "怎樣為旅行每月存一筆錢？",
-          "url": "/fire-and-travel/guides/monthly-travel-savings-plan.html"
+          "url": "/guides/monthly-travel-savings-plan.html"
         }
       ]
     },
@@ -1252,15 +1267,15 @@
       "related": [
         {
           "title": "出糧後怎樣分配收入？",
-          "url": "/fire-and-travel/guides/payday-income-allocation.html"
+          "url": "/guides/payday-income-allocation.html"
         },
         {
           "title": "香港應急儲備要多少？",
-          "url": "/fire-and-travel/guides/emergency-fund-hk.html"
+          "url": "/guides/emergency-fund-hk.html"
         },
         {
           "title": "香港每月預算怎樣做？",
-          "url": "/fire-and-travel/guides/hk-monthly-budget.html"
+          "url": "/guides/hk-monthly-budget.html"
         }
       ]
     },
@@ -1324,21 +1339,21 @@
         },
         {
           "title": "本站旅行現金流試算器",
-          "url": "https://todays-tasks.com/fire-and-travel/calculators/travel.html"
+          "url": "https://fireandjourney.com/calculators/travel.html"
         }
       ],
       "related": [
         {
           "title": "旅行預算與現金流試算",
-          "url": "/fire-and-travel/calculators/travel.html"
+          "url": "/calculators/travel.html"
         },
         {
           "title": "旅行現金流怎樣安排？",
-          "url": "/fire-and-travel/guides/travel-cashflow.html"
+          "url": "/guides/travel-cashflow.html"
         },
         {
           "title": "月光族如何建立緊急預備金？",
-          "url": "/fire-and-travel/guides/emergency-fund-paycheck-to-paycheck.html"
+          "url": "/guides/emergency-fund-paycheck-to-paycheck.html"
         }
       ]
     }

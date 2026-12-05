@@ -80,7 +80,7 @@ def render_guide(guide):
         for item in guide.get("related", [])
     )
     return f'''<!doctype html>
-<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(guide["title"])}｜財與遠方</title><meta name="description" content="{escape(guide["description"], quote=True)}"><link rel="canonical" href="{escape(canonical, quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(guide["title"], quote=True)}｜財與遠方"><meta property="og:description" content="{escape(guide["description"], quote=True)}"><meta property="og:url" content="{escape(canonical, quote=True)}">{adsense}<link rel="stylesheet" href="{BASE_PATH}assets/site.css"><script type="application/ld+json">{json_ld(guide, canonical)}</script></head><body><header class="site-header"><a class="brand" href="{BASE_PATH}"><span class="brand-mark">財</span><span>財與遠方</span></a><nav aria-label="主要導覽"><a href="{BASE_PATH}calculators/fire.html">財務自由試算</a><a href="{BASE_PATH}calculators/travel.html">旅行預算</a><a href="{BASE_PATH}guides/" aria-current="page">實用指南</a><a href="{BASE_PATH}articles/">深度文章</a><a href="{BASE_PATH}brokers/">券商介紹</a><a href="{BASE_PATH}news/">每週新聞</a></nav></header><main class="article"><p class="breadcrumb"><a href="{BASE_PATH}">首頁</a>　/　<a href="{BASE_PATH}guides/">實用指南</a>　/　{escape(guide["title"])}</p><p class="eyebrow">{escape(guide["eyebrow"])} · 更新於 {published}</p><h1>{escape(guide["title"])}</h1><p class="lead">{escape(guide["lead"])}</p><p class="fine-print">以下為一般教育資訊和情境示例，不是個人化投資或稅務建議。數字和規則會因產品、個人情況及法規而異，請以最新官方資料和產品文件為準。</p>{sections}<section><h2>常見問題</h2>{faqs}</section><section><h2>參考資料</h2><p>以下官方教育與監管資料供讀者進一步核對；引用不代表機構推薦任何投資產品。</p><ul>{sources}</ul></section><section class="callout"><h2>繼續規劃</h2><p>{related}</p><p><a href="{BASE_PATH}guides/">返回全部理財與投資指南 →</a></p></section></main><footer class="site-footer"><div><a class="brand" href="{BASE_PATH}"><span class="brand-mark">財</span><span>財與遠方</span></a><p>用數字規劃自由，用預算留住遠方。</p></div><nav aria-label="頁尾導覽"><a href="{BASE_PATH}about.html">關於本站</a><a href="{BASE_PATH}disclaimer.html">免責聲明</a><a href="{BASE_PATH}privacy.html">私隱政策</a><a href="{BASE_PATH}news/">每週新聞</a></nav><small>© 2026 財與遠方</small></footer></body></html>'''
+<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(guide["title"])}｜財與遠方</title><meta name="description" content="{escape(guide["description"], quote=True)}"><link rel="canonical" href="{escape(canonical, quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(guide["title"], quote=True)}｜財與遠方"><meta property="og:description" content="{escape(guide["description"], quote=True)}"><meta property="og:url" content="{escape(canonical, quote=True)}">{adsense}<link rel="stylesheet" href="{BASE_PATH}assets/site.css"><script type="application/ld+json">{json_ld(guide, canonical)}</script></head><body><header class="site-header"><a class="brand" href="{BASE_PATH}"><span class="brand-mark">財</span><span>財與遠方</span></a><nav aria-label="主要導覽"><a href="{BASE_PATH}calculators/fire.html">財務自由試算</a><a href="{BASE_PATH}calculators/travel.html">旅行預算</a><a href="{BASE_PATH}guides/" aria-current="page">實用指南</a><a href="{BASE_PATH}brokers/">券商介紹</a><a href="{BASE_PATH}news/">每週新聞</a></nav></header><main class="article"><p class="breadcrumb"><a href="{BASE_PATH}">首頁</a>　/　<a href="{BASE_PATH}guides/">實用指南</a>　/　{escape(guide["title"])}</p><p class="eyebrow">{escape(guide["eyebrow"])} · 更新於 {published}</p><h1>{escape(guide["title"])}</h1><p class="lead">{escape(guide["lead"])}</p><p class="fine-print">以下為一般教育資訊和情境示例，不是個人化投資或稅務建議。數字和規則會因產品、個人情況及法規而異，請以最新官方資料和產品文件為準。</p>{sections}<section><h2>常見問題</h2>{faqs}</section><section><h2>參考資料</h2><p>以下官方教育與監管資料供讀者進一步核對；引用不代表機構推薦任何投資產品。</p><ul>{sources}</ul></section><section class="callout"><h2>繼續規劃</h2><p>{related}</p><p><a href="{BASE_PATH}guides/">返回全部理財與投資指南 →</a></p></section></main><footer class="site-footer"><div><a class="brand" href="{BASE_PATH}"><span class="brand-mark">財</span><span>財與遠方</span></a><p>用數字規劃自由，用預算留住遠方。</p></div><nav aria-label="頁尾導覽"><a href="{BASE_PATH}about.html">關於本站</a><a href="{BASE_PATH}disclaimer.html">免責聲明</a><a href="{BASE_PATH}privacy.html">私隱政策</a><a href="{BASE_PATH}news/">每週新聞</a></nav><small>© 2026 財與遠方</small></footer></body></html>'''
 
 
 def render_cards():
@@ -100,14 +100,41 @@ def render_cards():
     )
 
 
+def render_featured_articles():
+    articles = DATA.get("featuredArticles", [])
+    if not articles:
+        return ""
+    cards = []
+    for article in articles:
+        url = escape(article["url"], quote=True)
+        title = escape(article["title"])
+        description = escape(article["description"])
+        eyebrow = escape(article["eyebrow"])
+        cards.append(
+            f'<article class="card"><p class="eyebrow">{eyebrow}</p>'
+            f'<h2><a href="{url}">{title}</a></h2><p>{description}</p>'
+            f'<a class="text-link" href="{url}">閱讀專題指南 →</a></article>'
+        )
+    return (
+        '<section class="section-block" id="featured-topics"><div class="section-head">'
+        '<div><p class="eyebrow">專題實用指南</p><h2>AI、職涯與晶片科技</h2></div>'
+        '<p>把資料查證專題放進實用指南，方便從職場變化和晶片供應鏈角度建立判斷。</p></div>'
+        f'<div class="card-grid">{"".join(cards)}</div></section>'
+    )
+
+
 def main():
     for guide in DATA["guides"]:
         path = ROOT / "guides" / f'{guide["slug"]}.html'
         path.write_text(render_guide(guide), encoding="utf-8")
     index_path = ROOT / "guides/index.html"
     index = index_path.read_text(encoding="utf-8")
-    section = render_cards()
-    pattern = re.compile(r'<section class="section-block" id="evergreen-guides">.*?</section>')
+    section = render_cards() + render_featured_articles()
+    pattern = re.compile(
+        r'<section class="section-block" id="evergreen-guides">.*?</section>\s*'
+        r'(?:<section class="section-block" id="featured-topics">.*?</section>)?',
+        re.S,
+    )
     if pattern.search(index):
         index = pattern.sub(lambda _: section, index, count=1)
     else:
@@ -116,7 +143,7 @@ def main():
             raise SystemExit("Could not find a safe insertion point in guides/index.html")
         index = index.replace(marker, section + marker, 1)
     index_path.write_text(index, encoding="utf-8")
-    print(f'Generated {len(DATA["guides"])} evergreen guides and refreshed guides/index.html.')
+    print(f'Generated {len(DATA["guides"])} evergreen guides and {len(DATA.get("featuredArticles", []))} featured topic guides.')
 
 
 if __name__ == "__main__":

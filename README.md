@@ -7,7 +7,7 @@
 - `/calculators/fire.html`：FIRE 年期情境試算器
 - `/calculators/travel.html`：長途旅行現金流試算器
 - `/guides/`：FIRE、被動收入、香港預算、應急金、複利、ETF、投資費用與防騙指南；來源資料在 `data/guides.json`
-- `/articles/`：AI、工作與科技投資深度文章；文章列有原始來源、更新日期與風險限制
+- `/guides/#featured-topics`：收錄 AI、工作與晶片科技兩篇專題指南；原文章網址保留以避免改動既有搜尋連結
 - `/brokers/`：IBKR、老虎證券、富途及 Webull 香港法團、牌照、官方費率與邀請連結披露；資料在 `data/brokers.json`，由 `scripts/build_brokers.py` 產生
 - `/news/`：每週新聞摘要；來源、原文連結和日期隨文章列出
 
