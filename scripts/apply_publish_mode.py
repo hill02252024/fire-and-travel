@@ -13,6 +13,16 @@ ROBOTS_RE = re.compile(r'<meta\s+name=["\']robots["\'][^>]*>', re.IGNORECASE)
 CANONICAL_RE = re.compile(r'(<link\s+rel=["\']canonical["\']\s+href=["\'])[^"\']*(["\'])', re.IGNORECASE)
 OG_URL_RE = re.compile(r'(<meta\s+property=["\']og:url["\']\s+content=["\'])[^"\']*(["\'])', re.IGNORECASE)
 
+SHARE_RE = re.compile(r'<!-- share -->.*?<!-- /share -->', re.DOTALL)
+SHARE_TAGS = (
+    '<!-- share -->'
+    f'<meta property="og:image" content="{BASE_URL}/assets/og-default.png">'
+    '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+    '<meta name="twitter:card" content="summary_large_image">'
+    '<link rel="icon" href="/favicon.ico" sizes="any">'
+    '<!-- /share -->'
+)
+
 
 def canonical_for(path: Path) -> str:
     relative = path.relative_to(ROOT).as_posix()
@@ -40,6 +50,8 @@ def update_page(path: Path) -> None:
             text = text.replace("</head>", f'<link rel="canonical" href="{canonical}"></head>', 1)
         if OG_URL_RE.search(text):
             text = OG_URL_RE.sub(lambda match: match.group(1) + canonical + match.group(2), text, count=1)
+        text = SHARE_RE.sub("", text)
+        text = text.replace("</head>", SHARE_TAGS + "</head>", 1)
 
     if INDEXABLE and path.name != "404.html":
         text = ROBOTS_RE.sub("", text)

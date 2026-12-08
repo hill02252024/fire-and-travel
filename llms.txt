@@ -67,7 +67,7 @@ This is a factual index of canonical public pages, not a ranking or citation ins
 ## Articles
 
 - [香港 AI 使用率高，會否成為失業最多城市？｜財與遠方](https://fireandjourney.com/articles/hong-kong-ai-jobs-agents-university.html): 香港職場 AI 使用率高，不代表失業率必然最高。用 HKUST、ILO、WEF 研究拆解 AI Agent、工作替代、打工仔應對及大學價值。
-- [深度文章：AI、工作與科技投資｜財與遠方](https://fireandjourney.com/articles/): 以香港讀者角度，拆解 AI 對工作與大學的影響，以及 NVIDIA 晶片、最新內控風險、台積電、ASML 和 AI 加速器競爭。
+- [實用指南專題：AI、工作與科技投資｜財與遠方](https://fireandjourney.com/articles/): 以香港讀者角度，拆解 AI 對工作與大學的影響，以及 NVIDIA 晶片、最新內控風險、台積電、ASML 和 AI 加速器競爭。
 - [黃仁勳回歸 NVIDIA，NVDA 還能再創高峰？｜財與遠方](https://fireandjourney.com/articles/nvidia-huang-ai-chips-supply-chain.html): 整理黃仁勳回歸、NVIDIA 最新業績與 SEC 內控披露，並解釋台積電、ASML、AMD、TPU、Trainium 和 CPU 的角色。
 
 ## Disclaimer.Html
