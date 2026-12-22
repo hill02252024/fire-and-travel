@@ -5,7 +5,7 @@
   "publisher": "財與遠方",
   "origin": "https://fireandjourney.com",
   "catalogueUrl": "https://fireandjourney.com/content-catalog.json",
-  "pageCount": 38,
+  "pageCount": 44,
   "note": "Canonical public pages from the published sitemap. Read each page for current details and sources.",
   "pages": [
     {
@@ -93,6 +93,13 @@
       "section": "disclaimer.html"
     },
     {
+      "url": "https://fireandjourney.com/guides/ai-orders-cash-flow-oracle-workplace.html",
+      "title": "AI 訂單再強，也要問現金流幾時回來？｜財與遠方",
+      "description": "由 Oracle 收入高增長與負自由現金流出發，結合香港公司全面使用 AI 的工作觀察，分析訂單、盈利、現金、標書價格、專業能力與辦公室成本。",
+      "language": "zh-HK",
+      "section": "guides"
+    },
+    {
       "url": "https://fireandjourney.com/guides/automated-quant-trading-reality.html",
       "title": "自動量化交易真的可行嗎？由 AI、大數據與經濟學看 7 個問題｜財與遠方",
       "description": "自動量化交易是否必賺？用 AI、大數據和經濟學角度檢查回測陷阱、交易成本、課程銷售誘因、包賠承諾及樣本外驗證方法。",
@@ -142,9 +149,23 @@
       "section": "guides"
     },
     {
+      "url": "https://fireandjourney.com/guides/hk-broker-comparison-beginners.html",
+      "title": "香港網上券商比較：Webull、老虎、富途、IBKR 新手怎麼選？｜財與遠方",
+      "description": "以新手角度比較 Webull 微牛、老虎證券、富途及 IBKR 的香港法團、牌照、官方收費、適合對象與限制，並提供選券商前的檢查清單。",
+      "language": "zh-HK",
+      "section": "guides"
+    },
+    {
       "url": "https://fireandjourney.com/guides/hk-monthly-budget.html",
       "title": "香港每月預算怎樣做？先分清生活費、儲蓄和目標資金｜財與遠方",
       "description": "用港元收入和實際帳單建立每月預算：整理固定支出、彈性消費、儲蓄與還債，並以適合香港生活的方式定期檢視。",
+      "language": "zh-HK",
+      "section": "guides"
+    },
+    {
+      "url": "https://fireandjourney.com/guides/how-to-open-broker-account-hk.html",
+      "title": "香港怎樣開網上券商戶口？新手開戶步驟與注意事項｜財與遠方",
+      "description": "香港網上券商開戶步驟整理：準備文件、核對 SFC 牌照、閱讀客戶協議、入金、風險評估與首次下單前的檢查，適用於 Webull、老虎、富途及 IBKR 等。",
       "language": "zh-HK",
       "section": "guides"
     },
@@ -205,6 +226,13 @@
       "section": "guides"
     },
     {
+      "url": "https://fireandjourney.com/guides/nvidia-rebound-ai-chip-demand-quantum.html",
+      "title": "NVIDIA 單日急升 12%：是轉勢，還是超跌反彈？｜財與遠方",
+      "description": "由 NVIDIA 單日反彈、AI 晶片訂單和公司風險出發，用香港投資者角度分析基本因素、現金流、AMD 與 Intel 競爭，以及量子電腦會否取代 GPU。",
+      "language": "zh-HK",
+      "section": "guides"
+    },
+    {
       "url": "https://fireandjourney.com/guides/passive-income.html",
       "title": "被動收入不是零工作：股息、租金與網上收入風險｜財與遠方",
       "description": "比較利息、股息、租金、網上內容和版稅的資本、維護時間與風險；不把收入來源說成保證回報。",
@@ -257,6 +285,20 @@
       "url": "https://fireandjourney.com/news/2026-12-05.html",
       "title": "本週理財與旅行焦點：基建債券派息年息 3.50%、金融防騙與內地免簽｜財與遠方",
       "description": "截至 2026 年 12 月 5 日，本週三項值得香港讀者留意的消息：金管局公布零售基建債券其中一期派息年息為 3.50%；四個金融監管機構提醒市民提防資料外洩後的針對性騙案；中國宣布延長 49 個國家的單方免簽政策。以下分開已公布的事實與可能影響，並非買賣或旅遊建議。",
+      "language": "zh-HK",
+      "section": "news"
+    },
+    {
+      "url": "https://fireandjourney.com/news/2026-12-12.html",
+      "title": "本週理財與旅行焦點：港元息率上調、FPS 跨境付款與澳門泊車優惠｜財與遠方",
+      "description": "截至 2026 年 12 月 12 日，本週四項值得香港讀者留意的消息：金管局上調基本利率；滙豐調高港元最優惠利率及儲蓄利率；FPS 跨境 QR 付款服務將於 12 月 14 日推出；澳門機場聖誕期間提供泊車費半價。以下分清已公布的安排與可能影響，並非投資、借貸或旅遊建議。",
+      "language": "zh-HK",
+      "section": "news"
+    },
+    {
+      "url": "https://fireandjourney.com/news/2026-12-19.html",
+      "title": "本週理財與旅行焦點：積金局研減 MPF 費用、海外信用卡簽賬佔三成三｜財與遠方",
+      "description": "截至 2026 年 12 月 19 日，本週兩項值得香港讀者留意的消息：積金局提出六項強積金減費建議，並提醒成員審慎看待全自由行轉移；金管局公布第三季香港發行信用卡交易總額及海外消費比例。減費建議尚未等同已落實，信用卡數字亦只屬整體市場統計。",
       "language": "zh-HK",
       "section": "news"
     },
