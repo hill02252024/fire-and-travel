@@ -74,6 +74,7 @@ This is a factual index of canonical public pages, not a ranking or citation ins
 
 - [香港 AI 使用率高，會否成為失業最多城市？｜財與遠方](https://fireandjourney.com/articles/hong-kong-ai-jobs-agents-university.html): 香港職場 AI 使用率高，不代表失業率必然最高。用 HKUST、ILO、WEF 研究拆解 AI Agent、工作替代、打工仔應對及大學價值。
 - [實用指南專題：AI、工作與科技投資｜財與遠方](https://fireandjourney.com/articles/): 以香港讀者角度，拆解 AI 對工作與大學的影響，以及 NVIDIA 晶片、最新內控風險、台積電、ASML 和 AI 加速器競爭。
+- [量子電腦會否令銀行與密碼世界大崩壞？拆解「21 秒破解」迷思｜財與遠方](https://fireandjourney.com/articles/quantum-computing-banks-rsa-hkma.html): 金管局 12 月成立量子金融專家小組，Google 研究估 13 部量子電腦 21 秒可恢復比特幣私鑰。拆解三個迷思：量子電腦能否破解 RSA、雙重驗證有沒有用、是否千年蟲 2.0，以及普通人可以怎樣準備。
 - [黃仁勳回歸 NVIDIA，NVDA 還能再創高峰？｜財與遠方](https://fireandjourney.com/articles/nvidia-huang-ai-chips-supply-chain.html): 整理黃仁勳回歸、NVIDIA 最新業績與 SEC 內控披露，並解釋台積電、ASML、AMD、TPU、Trainium 和 CPU 的角色。
 
 ## Disclaimer.Html

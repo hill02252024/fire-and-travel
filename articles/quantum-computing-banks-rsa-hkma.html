@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>量子電腦會否令銀行與密碼世界大崩壞？拆解「21 秒破解」迷思｜財與遠方</title>
+<meta name="description" content="金管局 12 月成立量子金融專家小組，Google 研究估 13 部量子電腦 21 秒可恢復比特幣私鑰。拆解三個迷思：量子電腦能否破解 RSA、雙重驗證有沒有用、是否千年蟲 2.0，以及普通人可以怎樣準備。">
+<link rel="canonical" href="https://fireandjourney.com/articles/quantum-computing-banks-rsa-hkma.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="量子電腦會否令銀行與密碼世界大崩壞？">
+<meta property="og:description" content="拆解「21 秒破解」迷思：量子電腦與 RSA、雙重驗證、千年蟲比較，以及金管局量子金融專家小組的工作與普通人應對。">
+<meta property="og:url" content="https://fireandjourney.com/articles/quantum-computing-banks-rsa-hkma.html">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"量子電腦會否令銀行與密碼世界大崩壞？拆解「21 秒破解」迷思與香港準備","description":"拆解「21 秒破解」迷思：量子電腦與 RSA、雙重驗證、千年蟲比較，以及金管局量子金融專家小組的工作與普通人應對。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-HK","author":{"@type":"Organization","name":"財與遠方編輯部"},"publisher":{"@type":"Organization","name":"財與遠方"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://fireandjourney.com/articles/quantum-computing-banks-rsa-hkma.html"}}</script>
+<!-- share --><meta property="og:image" content="https://fireandjourney.com/assets/og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="any"><!-- /share --></head>
+<body>
+<header class="site-header"><a class="brand" href="/"><span class="brand-mark">財</span><span>財與遠方</span></a><nav aria-label="主要導覽"><a href="/calculators/fire.html">財務自由試算</a><a href="/calculators/travel.html">旅行預算</a><a href="/guides/">實用指南</a><a href="/brokers/">券商介紹</a><a href="/news/">每週新聞</a></nav></header>
+<main class="article">
+<p class="breadcrumb"><a href="/">首頁</a>　/　<a href="/guides/#featured-topics">實用指南</a>　/　量子電腦與金融安全專題</p>
+<p class="eyebrow">科技與金融安全 · 更新於 2026 年 12 月 26 日</p>
+<h1>量子電腦會否令銀行與密碼世界大崩壞？拆解「21 秒破解」迷思</h1>
+<p class="lead">最近有兩個消息令不少人緊張：加拿大當局建議市民準備少量現金和額外一種支付方式；香港金管局在 12 月 21 日成立量子金融專家小組。於是「量子電腦很快破解所有密碼」的說法又再流行。這篇用三個問題拆解：量子電腦是否已經可以破解 RSA？雙重驗證能否救到我們？這件事是否千年蟲 2.0？</p>
+<aside class="trust-line"><strong>先講結論：</strong>金管局說得很清楚——據目前所知，量子電腦尚未能破解現時銀行業廣泛使用的公鑰密碼技術。這不是今日爆發的災難，而是一個需要提早準備的長期風險。恐慌不需要，盤點需要做。</aside>
+
+<section>
+<h2>兩個消息，為何令人緊張</h2>
+<p>第一個消息：加拿大政府與央行建議市民準備少量現金、甚至幾種支付方式，原因是如果網絡攻擊令銀行、支付系統、電話或者電力短暫中斷，市民至少有現金可以買東西。這個建議針對的是<strong>網絡韌性</strong>，不是說量子電腦明天就會攻擊銀行，但兩者背後的邏輯相同：當金融系統愈來愈依賴數碼基建，後備方案就愈重要。</p>
+<p>第二個消息：金管局 2026 年 12 月 21 日宣布成立<strong>量子金融專家小組</strong>，成員包括金融機構、科技企業、學者及監管機構，初期工作涵蓋三個範疇：制訂後量子密碼學（PQC）過渡方案並試行、評估量子密鑰分發（QKD）能否加強金融通訊保安、以及開發量子運算在風險建模與投資組合優化的應用。同一日，金管局亦宣布為其與科大合作開發的 PQC 工具包引入開放授權，銀行以外的機構都可以免費使用。</p>
+<p>兩個消息加起來，令人覺得「量子大崩壞」很近。但監管機構成立專家小組，正是因為它們判斷威脅未到、而準備需時——這是風險管理的標準做法，不是末日預告。</p>
+</section>
+
+<section>
+<h2>「21 秒破解」這個數字，不要誤解</h2>
+<p>2026 年 12 月 8 日，Google Quantum AI 與瑞典皇家理工學院（KTH）在 arXiv 發表預印本論文，估計在一個假設的未來硬件架構下，最多 13 部透過量子網絡連接的容錯量子電腦，或者 37 部以傳統網絡協調的機器，可以將恢復比特幣所用 secp256k1 橢圓曲線私鑰的時間壓縮到大約 21 秒；在比特幣平均 10 分鐘的出塊時間內，攻擊成功率由約 61% 上升到約 96%。</p>
+<p>聽落很驚人，但有幾個前提必須一併閱讀：</p>
+<ol>
+<li><strong>這是理論資源估算，不是已經發生的攻擊。</strong>論文沒有任何硬件實驗；Bitcoin Security Consortium 的回應是「這部機器不存在，而且多數專家估計 2030 年代之前都不會出現」。</li>
+<li><strong>目標是橢圓曲線加密（ECC），不是直接講 RSA。</strong>比特幣用的 secp256k1 是 ECC 的一種；銀行系統用的公鑰密碼組合更複雜，不可以用一句「21 秒全部破解」概括。</li>
+<li><strong>前提是容錯量子電腦和量子網絡。</strong>論文自己都承認，超導架構的量子網絡仍然是未解決的技術難題；沒有量子網絡就要 37 部機器。現時最大的超導量子晶片只有一千多個量子位元，而 Google 3 月的論文估算單機都要接近 50 萬個實體量子位元才能做到類似攻擊——即所需硬件與現時技術水平相差超過三個數量級。</li>
+</ol>
+<p>所以「21 秒」的正確讀法是：如果將來有這樣的硬件，攻擊可以很快——而「將來有這樣的硬件」正是金管局說要提早準備的原因。不是驚現在，是驚不準備。</p>
+</section>
+
+<section>
+<h2>RSA 與你的登入密碼，不是同一樣東西</h2>
+<p>很多人聽到「RSA 被破解」，就以為自己的六位數字銀行密碼會被人一秒猜中。其實兩者是不同層次。</p>
+<p>RSA 與 ECC 屬於<strong>公鑰加密</strong>，主要用途是保護傳輸：你登入銀行網站時，瀏覽器與銀行伺服器之間如何建立安全通道、如何驗證對方身份、如何簽名，靠的就是這類技術。而你輸入的密碼，銀行通常用雜湊（hash）方式儲存，不會以明文放在伺服器——這套機制與公鑰加密又不同。</p>
+<p>所以即使將來量子電腦真的破解到 RSA 或 ECC，受影響的主要是：網站與伺服器之間的安全連接、數碼證書、電子簽名、金融交易驗證、區塊鏈私鑰、銀行之間的通訊，以及一些用舊加密保護的長期資料。但這不等於量子電腦可以直接「猜」你的提款密碼。</p>
+<p>真正需要擔心的是另一種攻擊，叫「先儲存，之後再解密」（harvest now, decrypt later）：攻擊者今日將加密通訊抄低，等將來量子電腦夠強再慢慢解開。所以不是等到量子電腦出現才開始換鎖，而是要現在就開始——因為今日儲存的資料，將來可能被解讀。</p>
+</section>
+
+<section>
+<h2>雙重驗證可以擋量子電腦嗎</h2>
+<p>我們常用的雙重驗證——SMS 驗證碼、手機 App 動態密碼、面部識別、指紋、硬件保安匙——的作用是：即使攻擊者偷到你的密碼，他都不一定有你部手機、硬件匙或者生物特徵。對於大部分普通盜號，它仍然有效，繼續用。</p>
+<p>但雙重驗證不是對抗量子電腦的終極方案。如果將來保護驗證過程的加密系統本身被破解，或者攻擊者用 SIM 卡轉移、釣魚網站、惡意軟件繞過驗證，雙重驗證都會失效——尤其 SMS 本身就是最弱的一環。</p>
+<p>真正針對量子風險的是<strong>後量子密碼學（Post-Quantum Cryptography，PQC）</strong>：將現有 RSA、ECC 逐步換成理論上可以抵抗量子電腦的新算法。NIST 在 2024 年已經公布首批 PQC 標準；金管局做的工作——量子準備度指數、PQC 工具包、專家小組——就是協助銀行評估準備程度、試行過渡方案。銀行系統不是換一個 app 那麼簡單：櫃員機、網上銀行、支付網關、證書系統、第三方服務商及大量舊設備都可能要動，所以才需要時間表。</p>
+</section>
+
+<section>
+<h2>櫃員機會否被量子電腦不斷試密碼</h2>
+<p>不會那麼簡單，有三個原因：</p>
+<ol>
+<li><strong>量子電腦不是無限快的密碼猜測機。</strong>它的優勢是解決某一類數學問題——大整數分解、離散對數——而不是將所有六位數字組合一秒試完。用它來「逐個密碼試」是用大炮打蚊子，效率低過直接用傳統方法撞庫。</li>
+<li><strong>櫃員機與銀行系統本身有防暴力破解機制。</strong>連續輸錯會鎖卡、暫停服務、要求重新驗證，甚至凍結帳戶。</li>
+<li><strong>實際攻擊通常不是這樣做。</strong>釣魚網站、木馬、偽裝客服、資料外洩、內部人員盜用身份——這些才是常見路徑，與量子電腦沒有必然關係。</li>
+</ol>
+<p>所以鎖定時間、嘗試次數限制、異常交易監控與雙重驗證，今日仍然有用。但它們要與其他保安措施配合，不可以單靠「錯三次就鎖」當作萬應丹。</p>
+</section>
+
+<section>
+<h2>量子電腦是否千年蟲 2.0</h2>
+<p>不是，兩者的結構完全不同。千年蟲是一個明確、有截止日期的問題：舊系統用兩位數字表示年份，到 2000 年會出事，所以可以逐個系統檢查和修正，修好就修好。</p>
+<p>量子風險不同：它不是在某個日期突然爆發，而是一個可能持續多年的<strong>過渡風險</strong>。量子電腦不會一開機就令所有電腦死亡，它主要威脅依賴舊公鑰加密的系統。但「不是一夜之間全部壞」不代表可以不理——金融、政府、醫療、電力、電訊與雲端資料，很多已經加密儲存了敏感資料；如果將來量子電腦夠強而舊資料未及時遷移，就會出現「今日儲存、將來解密」的風險。</p>
+<p>所以量子準備最需要的不是恐慌，而是<strong>提前盤點</strong>：哪些系統在用 RSA 或 ECC？哪些資料需要長期保密？哪些第三方供應商仍未支援後量子密碼？哪些舊硬件不能更新？這些才是真正的工程問題，亦是金管局 PQC 工具包幫銀行做的事。</p>
+</section>
+
+<section>
+<h2>量子電腦與 AI 哪個更厲害？讀書還有沒有用？</h2>
+<p>兩者不是同一種能力，不可以簡單比較。AI 主要透過數據與模型學習模式、生成內容、自動化工作；風險是誤導、詐騙、內容造假與就業結構改變。量子電腦利用量子力學處理某一類傳統電腦很難解決的數學問題，對密碼、材料科學、藥物研發、優化問題與金融風險模型可能有幫助，但不是萬能電腦，更加不會取代所有 AI 工作。</p>
+<p>反而未來可能是兩者一起發展：AI 幫手發現漏洞、自動化安全檢測、分析異常交易；量子計算改變加密與某些複雜計算。至於「是否到了不需要讀書的年代」——我不同意。新技術愈多，愈需要人理解加密如何運作、如何判斷消息是否誇大、如何設計安全系統與管理風險。AI 可以寫程式、整理資料、生成草稿，但判斷風險、承擔責任與做最終決定，仍然需要人。</p>
+</section>
+
+<section>
+<h2>普通人可以做的五件事</h2>
+<ol>
+<li><strong>繼續用雙重驗證，但升級方式：</strong>優先用硬件保安匙或認證器 App，不要只靠 SMS。</li>
+<li><strong>分散風險：</strong>不要將所有資金、所有支付方式綁死在同一個平台或同一間銀行。</li>
+<li><strong>保留少量現金，特別是小額鈔票：</strong>以防網絡或支付系統短暫中斷。但現金只是應急，不代表要將所有財富放在家——加拿大那個建議也是「少量」與「幾種方式」，不是叫你不要用銀行。</li>
+<li><strong>留意銀行與支付平台的安全通知：</strong>不要點擊陌生連結，不要將驗證碼交給任何人——無論對方聲稱是誰。</li>
+<li><strong>如果你是企業或技術人員：</strong>開始盤點加密資產，了解 PQC 與系統遷移時間表。金管局的 PQC 工具包已經開放授權，銀行以外的機構都可以免費使用。</li>
+</ol>
+</section>
+
+<section>
+<h2>結論：量子時代不是災難，是一次大型安全升級</h2>
+<p>量子電腦不是末日。金管局說得清楚：量子電腦暫時未能破解銀行廣泛使用的公鑰密碼；Google 那 21 秒是理論估算，所需硬件尚未存在。但「尚未」不等於「不用準備」——因為換密碼系統需要時間，因為今日的加密資料將來可能被解密。</p>
+<p>真正危險的不是量子電腦本身，而是我們以為它還很遙遠，於是繼續用舊加密、舊系統、舊流程，等到問題出現才補救。誰提早準備，誰就可以在新技術來臨之前將風險控制住。對普通人來講，最實際的準備不是學量子物理，而是用好雙重驗證、分散資金、留些現金、保持警覺。</p>
+</section>
+
+<section><h2>常見問題</h2><section><h3>量子電腦是否已經可以破解銀行密碼？</h3><p>不是。金管局 2026 年 12 月 21 日說得很清楚：據目前所知，量子電腦尚未能破解現時銀行業廣泛使用的公鑰密碼技術。Google 的「21 秒」是針對比特幣所用橢圓曲線的理論估算，所需容錯量子電腦與量子網絡現在不存在。</p></section><section><h3>雙重驗證在量子時代還有沒有用？</h3><p>有，但它防的主要是普通盜號，不是專門對抗量子電腦。真正針對量子風險的是後量子密碼學（PQC），即逐步將 RSA、ECC 換成抗量子的新算法。建議優先使用硬件保安匙或認證器 App，減少依賴 SMS。</p></section><section><h3>我是否需要即刻提取所有現金？</h3><p>不需要。加拿大當局的建議是「少量現金加幾種支付方式」，是應急方案，不是說銀行系統明天癱瘓。合理做法是：日常備用少量小額鈔票，資金分散在不同銀行與支付工具，同時繼續用雙重驗證保護帳戶。</p></section><section><h3>量子電腦會否好像千年蟲那樣，到某日全部爆發？</h3><p>不會。千年蟲有明確截止日期，量子風險是持續多年的過渡風險，沒有單一爆發日。它主要威脅依賴舊公鑰加密的系統，而不是所有電腦同時失效。正確應對是提前盤點與逐步遷移，不是恐慌。</p></section></section>
+
+<section class="source-box"><h2>資料來源</h2><ul>
+<li><a href="https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261221-4/" target="_blank" rel="noopener noreferrer">香港金融管理局：金管局成立量子金融專家小組 支援金融業迎接量子時代（2026-12-21）</a></li>
+<li><a href="https://research.google/pubs/quantum-attacks-on-elliptic-curve-cryptography-within-the-block-times-of-most-cryptocurrencies/" target="_blank" rel="noopener noreferrer">Google Research：Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies（arXiv:2612.13694）</a></li>
+<li><a href="https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/07/20260727-3/" target="_blank" rel="noopener noreferrer">香港金融管理局：金管局發表量子準備度白皮書及指數（2026-07-27）</a></li>
+<li><a href="https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/11/20261102-6/" target="_blank" rel="noopener noreferrer">香港金融管理局：金管局與香港科技大學推出後量子密碼學工具包（2026-11-02）</a></li>
+</ul></section>
+<section class="callout"><h2>延伸閱讀</h2><p><a href="/articles/hong-kong-ai-jobs-agents-university.html">香港 AI 使用率高，會否成為失業最多城市？</a>　·　<a href="/guides/emergency-fund-hk.html">香港應急儲備要多少？</a>　·　<a href="/guides/#featured-topics">返回實用指南專題 →</a></p></section>
+<aside class="trust-line">本文於 2026 年 12 月 26 日更新，內容只作一般資訊，不構成投資、法律或網絡安全建議。量子技術發展速度快，最新狀況請查閱文中原始來源。</aside>
+</main>
+<footer class="site-footer"><div><a class="brand" href="/"><span class="brand-mark">財</span><span>財與遠方</span></a><p>用數字規劃自由，用預算留住遠方。</p></div><nav aria-label="頁尾導覽"><a href="/about.html">關於本站</a><a href="/disclaimer.html">免責聲明</a><a href="/privacy.html">私隱政策</a><a href="/guides/#featured-topics">實用指南專題</a><a href="/news/">每週新聞</a></nav><small>© 2026 財與遠方</small></footer>
+</body>
+</html>

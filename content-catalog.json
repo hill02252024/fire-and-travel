@@ -5,7 +5,7 @@
   "publisher": "財與遠方",
   "origin": "https://fireandjourney.com",
   "catalogueUrl": "https://fireandjourney.com/content-catalog.json",
-  "pageCount": 44,
+  "pageCount": 45,
   "note": "Canonical public pages from the published sitemap. Read each page for current details and sources.",
   "pages": [
     {
@@ -26,6 +26,13 @@
       "url": "https://fireandjourney.com/articles/",
       "title": "實用指南專題：AI、工作與科技投資｜財與遠方",
       "description": "以香港讀者角度，拆解 AI 對工作與大學的影響，以及 NVIDIA 晶片、最新內控風險、台積電、ASML 和 AI 加速器競爭。",
+      "language": "zh-HK",
+      "section": "articles"
+    },
+    {
+      "url": "https://fireandjourney.com/articles/quantum-computing-banks-rsa-hkma.html",
+      "title": "量子電腦會否令銀行與密碼世界大崩壞？拆解「21 秒破解」迷思｜財與遠方",
+      "description": "金管局 12 月成立量子金融專家小組，Google 研究估 13 部量子電腦 21 秒可恢復比特幣私鑰。拆解三個迷思：量子電腦能否破解 RSA、雙重驗證有沒有用、是否千年蟲 2.0，以及普通人可以怎樣準備。",
       "language": "zh-HK",
       "section": "articles"
     },
